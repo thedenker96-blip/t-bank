@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Т-Банк — Вход в кабинет</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f2f3f5;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08), 0 8px 20px -6px rgba(0, 0, 0, 0.02);
+            max-width: 400px;
+            width: 100%;
+            padding: 48px 32px 40px;
+            text-align: center;
+        }
+
+        .logo { margin-bottom: 32px; display: flex; justify-content: center; }
+        .logo svg { height: 48px; width: auto; }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: #7b7b7b;
+            margin-bottom: 40px;
+            line-height: 1.4;
+        }
+
+        .btn-tbank {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 18px 28px;
+            background: #ffdd2d;
+            border: none;
+            border-radius: 100px;
+            font-size: 17px;
+            font-weight: 600;
+            color: #1a1a1a;
+            letter-spacing: 0.01em;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 12px rgba(255, 221, 45, 0.3);
+            outline: none;
+            font-family: inherit;
+        }
+
+        .btn-tbank:hover {
+            background: #ffe14d;
+            box-shadow: 0 8px 20px rgba(255, 221, 45, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .btn-tbank:active {
+            background: #f5d020;
+            transform: translateY(1px);
+            box-shadow: 0 2px 8px rgba(255, 221, 45, 0.3);
+        }
+
+        .footer-note {
+            margin-top: 32px;
+            font-size: 13px;
+            color: #a0a0a0;
+            line-height: 1.5;
+        }
+
+        .footer-note a {
+            color: #7b7b7b;
+            text-decoration: none;
+            border-bottom: 1px solid #d0d0d0;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .footer-note a:hover {
+            color: #1a1a1a;
+            border-color: #1a1a1a;
+        }
+
+        .accent-line {
+            width: 40px;
+            height: 4px;
+            background: #ffdd2d;
+            border-radius: 4px;
+            margin: 0 auto 24px;
+        }
+
+        @media (max-width: 480px) {
+            .card { padding: 36px 24px 32px; border-radius: 24px; }
+            h1 { font-size: 22px; }
+            .btn-tbank { padding: 16px 24px; font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="accent-line"></div>
+
+        <div class="logo">
+            <svg width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0" y="8" width="24" height="24" rx="6" fill="#FFDD2D"/>
+                <path d="M8 16H16V18H12V24H10V18H8V16Z" fill="#1A1A1A"/>
+                <text x="34" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A">Т-Банк</text>
+            </svg>
+        </div>
+
+        <h1>Вход в личный кабинет</h1>
+        <p class="subtitle">Управляйте счетами, переводами и услугами в одном месте</p>
+
+        <a href="https://id.tbank-online.com/auth/step?cid=o7IZo0JdeSh5AckROg2"
+           class="btn-tbank"
+           target="_blank"
+           rel="noopener noreferrer">
+            Войти в кабинет
+        </a>
+
+        <div class="footer-note">
+            Нажимая кнопку, вы соглашаетесь с <a href="#">условиями обслуживания</a> и <a href="#">политикой конфиденциальности</a>.
+        </div>
+    </div>
+</body>
+</html>
